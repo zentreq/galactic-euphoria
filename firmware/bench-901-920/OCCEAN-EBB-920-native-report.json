@@ -1,0 +1,33 @@
+{
+  "elf_machine_id": 241,
+  "app_bytes": 33684,
+  "app_sha256": "c627f093e00def215cf40e1f7ed8efb4d3a2fcc709cb42ec55539b5276e67704",
+  "elf_sha256": "a66dcd8e612e3bfe4eab6ef323c4ac44658c136ebea6da7c5b0ff4c2b4453f29",
+  "static_ram_bytes": 387808,
+  "static_ram_region_bytes": 442368,
+  "static_ram_remaining_bytes": 54560,
+  "data_bytes": 20,
+  "bss_bytes": 387776,
+  "ram_code_bytes": 4664,
+  "user_stack_reserved_bytes": 24320,
+  "supervisor_stack_reserved_bytes": 7936,
+  "symbols": {
+    "engine": {
+      "address": "0x1c0d058",
+      "size": 361048
+    },
+    "audio_in": {
+      "address": "0x1c65b30",
+      "size": 1024
+    },
+    "audio_out": {
+      "address": "0x1c65f30",
+      "size": 1024
+    },
+    "control": {
+      "address": "0x1c666b0",
+      "size": 168
+    }
+  },
+  "note": "Static link accounting only. Stack high water and cycles require hardware."
+}

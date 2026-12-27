@@ -1,0 +1,1 @@
+Experimental SDK FWSC candidates; offline inspection only. No hardware validation, installation, flashing, release, or updater changes. Do not flash before recovery and qualification.
