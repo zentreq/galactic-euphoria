@@ -13,7 +13,7 @@ Independent experimental firmware for the M-VAVE Galaxia stereo pedal platform. 
 
 **Before playing:** these are bench candidates, not a stable firmware release. They can be downloaded for qualified experimental testing, but do not install them until a same-unit stock backup and independent cold-ROM recovery have been demonstrated. No official M-VAVE firmware is included. This project is unofficial and not affiliated with M-VAVE or JieLi.
 
-The guide uses shared physical control numbers and explicit actions: **turn**, **press**, **select**. Factory inscriptions in the illustrations identify the hardware, not the custom firmware behavior. The illustrations are flat transparent SVGs.
+The guide uses shared physical control numbers and explicit actions: **turn**, **press**, **select**. Factory inscriptions in the illustrations identify the hardware, not the custom firmware behavior. The illustrations are flat transparent SVG masters with high-resolution PNG previews for dependable mobile display. [Browse the illustrated asset gallery](assets/v3/README.md).
 
 Firmware compiles and packages exclusively through the separate public [Pocket Updater build-only pipeline](https://github.com/zentreq/pocket-updater/actions/runs/52177647599). Galactic Euphoria hosts documentation and byte-exact firmware distribution only.
 

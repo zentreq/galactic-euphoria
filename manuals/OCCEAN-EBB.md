@@ -10,7 +10,9 @@ EBB holds a slice of the sound that has just happened. A rolling stereo micro-lo
 
 ## 4.2 Find the controls
 
-![Galaxia factory front panel with numbered positions.](assets/galaxia-front.svg)
+![Galaxia factory front panel with numbered positions.](assets/v3/galaxia-front.png)
+
+[SVG source](assets/v3/galaxia-front.svg)
 
 If you have the purple Elemental Pro, use the same numbers in [1. Hardware at a glance](Hardware.md#12-elemental-pro--front-panel). Calibration and physical behavior still require a test.
 
@@ -30,9 +32,13 @@ The wet return starts off, and retrospective recording begins on boot. A wet tog
 
 ## 4.3 Capture the sound that just happened
 
-![Retrospective recording timeline: the recent interval before the capture press becomes the held loop.](assets/ebb-retrospective.svg)
+![Retrospective recording timeline: the recent interval before the capture press becomes the held loop.](assets/v3/ebb-retrospective.png)
 
-![Three visual steps: set Length 1, press Capture 13, turn Rate/Mode 2.](assets/ebb-capture.svg)
+[SVG source](assets/v3/ebb-retrospective.svg)
+
+![Three visual steps: set Length 1, press Capture 13, turn Rate/Mode 2.](assets/v3/ebb-capture.png)
+
+[SVG source](assets/v3/ebb-capture.svg)
 
 1. After recovery is qualified and dry audio is verified, set CROSS (6) to minimum, LOOP RETURN (4) moderate, WET RETURN (3) low, RATE / MODE (2) to position 1 and LENGTH (1) around the middle.
 2. Play briefly, **then** press CAPTURE (13). The last selected interval of input loops; the LED red component should show the held state.

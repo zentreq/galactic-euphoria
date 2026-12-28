@@ -4,17 +4,25 @@ The same physical control numbers are used throughout this guide. The white insc
 
 ## Models in perspective
 
-<img src="assets/galaxia-overview.svg" alt="Galaxia three-quarter view — blue enclosure, ribbed knobs, two footswitches, side audio jacks and top connectors." width="300"> <img src="assets/elemental-pro-overview.svg" alt="Elemental Pro three-quarter view — purple enclosure, stock lettering and shared hardware geometry." width="300">
+The diagrams below use new, versioned high-resolution PNG previews generated from the transparent, editable SVG masters. This avoids inconsistent SVG loading and code-preview behavior in mobile browsers. Use the SVG links for the original vectors.
+
+<img src="assets/v3/galaxia-overview.png" alt="Galaxia three-quarter view — blue enclosure, ribbed knobs, two footswitches, side audio jacks and top connectors." width="300"> <img src="assets/v3/elemental-pro-overview.png" alt="Elemental Pro three-quarter view — purple enclosure, stock lettering and shared hardware geometry." width="300">
+
+[Galaxia SVG](assets/v3/galaxia-overview.svg) · [Elemental Pro SVG](assets/v3/elemental-pro-overview.svg) · [Original cover linework SVG](assets/v3/galaxia-cover-linework.svg)
 
 The perspective views use the original Galaxia manual cover's vector drawing, with flat-color surfaces and the factory inscriptions. The front views below are the numbered reference plates.
 
 ## 1.1 Galaxia — front panel
 
-![Galaxia front panel: six knobs, four side audio jacks, centre LED and two footswitches, numbered 1–13.](assets/galaxia-front.svg)
+![Galaxia front panel: six knobs, four side audio jacks, centre LED and two footswitches, numbered 1–13.](assets/v3/galaxia-front.png)
+
+[SVG source](assets/v3/galaxia-front.svg)
 
 ## 1.2 Elemental Pro — front panel
 
-![Elemental Pro front panel with original purple finish and factory lettering; same physical numbers.](assets/elemental-pro-front.svg)
+![Elemental Pro front panel with original purple finish and factory lettering; same physical numbers.](assets/v3/elemental-pro-front.png)
+
+[SVG source](assets/v3/elemental-pro-front.svg)
 
 | No. | Physical control | Galaxia factory inscription | Elemental Pro factory inscription |
 |---:|---|---|---|
@@ -36,19 +44,25 @@ The perspective views use the original Galaxia manual cover's vector drawing, wi
 
 ## 1.3 Galaxia — connectors
 
-The left and right sides are defined with the face upward and the knobs away from you. The two side drawings are direct exterior views with the face upward: on the left side, the selector end is on the left; on the right side, it is on the right. The top connector edge is opposite the footswitches. The new Galaxia photographs establish the proportions and placement of the jack collars, hex nuts, enclosure screws, knob profiles and feet.
+The left and right sides are defined with the face upward and the knobs away from you. The two side drawings are direct exterior views with the face upward. **LEFT side (outputs): knobs LEFT, footswitches RIGHT; OUT MONO (7) then OUT STEREO (8) from left to right. RIGHT side (inputs): footswitches LEFT, knobs RIGHT; IN STEREO (10) then IN MONO (9) from left to right.** The top connector edge is opposite the footswitches. The new Galaxia photographs establish the proportions and placement of the jack collars, hex nuts, enclosure screws, knob profiles and feet.
 
 ### Left side — outputs
 
-![Galaxia left connector side; OUT MONO 7 and OUT STEREO 8.](assets/galaxia-left.svg)
+![Galaxia left connector side: knobs left, footswitches right, OUT MONO 7 then OUT STEREO 8.](assets/v3/galaxia-left.png)
+
+[SVG source](assets/v3/galaxia-left.svg)
 
 ### Right side — inputs
 
-![Galaxia right connector side; IN MONO 9 and IN STEREO 10.](assets/galaxia-right.svg)
+![Galaxia right connector side: footswitches left, knobs right, IN STEREO 10 then IN MONO 9.](assets/v3/galaxia-right.png)
+
+[SVG source](assets/v3/galaxia-right.svg)
 
 ### Top edge — USB and power
 
-![Galaxia top edge viewed directly from outside: DC input 15 at left, USB-C 14 at right and slightly lower.](assets/galaxia-top.svg)
+![Galaxia top edge viewed directly from outside: DC input 15 at left, USB-C 14 at right and slightly lower.](assets/v3/galaxia-top.png)
+
+[SVG source](assets/v3/galaxia-top.svg)
 
 Looking straight at the top end, with the knobs above the enclosure, **DC IN (15)** is the square-mounted barrel socket on the left and **USB-C (14)** is the smaller horizontal port on the right, slightly lower. This is the direct end-on view; it is reversed from the order as seen looking down at the front face.
 
@@ -56,15 +70,21 @@ Looking straight at the top end, with the knobs above the enclosure, **DC IN (15
 
 ### Left side — outputs
 
-![Elemental Pro left side, OUT MONO 7 and OUT STEREO 8.](assets/elemental-pro-left.svg)
+![Elemental Pro left side: knobs left, footswitches right, OUT MONO 7 then OUT STEREO 8.](assets/v3/elemental-pro-left.png)
+
+[SVG source](assets/v3/elemental-pro-left.svg)
 
 ### Right side — inputs
 
-![Elemental Pro right side, IN MONO 9 and IN STEREO 10.](assets/elemental-pro-right.svg)
+![Elemental Pro right side: footswitches left, knobs right, IN STEREO 10 then IN MONO 9.](assets/v3/elemental-pro-right.png)
+
+[SVG source](assets/v3/elemental-pro-right.svg)
 
 ### Top edge — USB and power
 
-![Elemental Pro top edge, DC input 15 at left and USB-C 14 at right; layout provisional.](assets/elemental-pro-top.svg)
+![Elemental Pro top edge, DC input 15 at left and USB-C 14 at right; layout provisional.](assets/v3/elemental-pro-top.png)
+
+[SVG source](assets/v3/elemental-pro-top.svg)
 
 The Galaxia factory manual identifies the audio jacks as separate 6.35 mm (1/4 inch) TS jacks. It identifies the DC supply as 9 V centre-negative, and USB-C power as 5 V (1 A adapter recommended). **For Elemental Pro, verify the markings and model-specific power specification on your own unit.** The top-edge positions are now photo-confirmed for Galaxia. For Elemental Pro, the side details, top-edge order and shared depth remain inferred from the Galaxia enclosure and prior front photographs, not confirmed by an Elemental Pro connector-side photograph. All drawings preserve visual proportions rather than measured dimensions. The illustrations are not service drawings or proof of PCB/revision compatibility.
 
@@ -83,4 +103,4 @@ Do not apply PACIFIC's power supply or TRS routing instructions to this hardware
 
 ---
 
-Illustrations: original Galaxia manual page 1 (perspective vector linework) and page 3 (front-panel vector contours), supplied product photographs (factory colors, inscriptions and Galaxia connector-side placement), supplied Nano Banana generated views (additional perspective and elevation reference), and original colored schematic side elevations. The photographs take precedence wherever the generated references differ. Reference numbering was revised for this guide. Logos identify physical models only; this project is unofficial. Illustrations are transparent SVGs, not photographs or exact mechanical drawings.
+Illustrations: original Galaxia manual page 1 (perspective vector linework) and page 3 (front-panel vector contours), supplied product photographs (factory colors, inscriptions and Galaxia connector-side placement), supplied Nano Banana generated views (additional perspective and elevation reference), and original colored schematic side elevations. The photographs take precedence wherever the generated references differ. Reference numbering was revised for this guide. Logos identify physical models only; this project is unofficial. The original artwork is transparent SVG; the inline figures are PNG previews, not photographs or exact mechanical drawings.

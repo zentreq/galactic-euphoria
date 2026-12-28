@@ -10,7 +10,9 @@ Galaxia Pro Lab is one stereo delay and one stereo eight-line FDN reverb. Use ei
 
 ## 3.2 Find the controls
 
-![Galaxia factory front panel, numbered physical controls.](assets/galaxia-front.svg)
+![Galaxia factory front panel, numbered physical controls.](assets/v3/galaxia-front.png)
+
+[SVG source](assets/v3/galaxia-front.svg)
 
 On Elemental Pro, the identical numbers refer to the purple pedal in [1. Hardware at a glance](Hardware.md#12-elemental-pro--front-panel). **Follow the numbers, not the stock effect inscriptions.** Control direction and physical selector calibration still need a pedal test.
 
@@ -30,7 +32,9 @@ Both effects start off. With both off, expect a dry digital audio path, not a cl
 
 ## 3.3 First sound — short echo
 
-![Three visual steps: turn Time 1, keep Feedback 4 low, then press footswitch 12.](assets/pro-short-echo.svg)
+![Three visual steps: turn Time 1, keep Feedback 4 low, then press footswitch 12.](assets/v3/pro-short-echo.png)
+
+[SVG source](assets/v3/pro-short-echo.svg)
 
 1. After recovery is qualified and dry audio is verified, turn **FEEDBACK (4)** low. Set **TIME (1)** near its short end and **DELAY RETURN (5)** low.
 2. Press **DELAY (12)**. The green LED component should illuminate. Keep **REVERB (13)** off.
@@ -41,7 +45,9 @@ Both effects start off. With both off, expect a dry digital audio path, not a cl
 
 ## 3.4 Choose how the engines meet
 
-![Three signal routes showing dry signal plus both wet returns, grouped selector positions 1–3, 4–6 and 7–9.](assets/pro-routing.svg)
+![Three signal routes showing dry signal plus both wet returns, grouped selector positions 1–3, 4–6 and 7–9.](assets/v3/pro-routing.png)
+
+[SVG source](assets/v3/pro-routing.svg)
 
 | ROUTE (2) | Processing path | Listen for |
 |---|---|---|

@@ -1,1 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="660" height="182" viewBox="0 0 660 182" role="img"><title>pro short echo</title><desc>Rotate Time, keep feedback low, press left switch to enable delay.</desc><rect x="8" y="8" width="210" height="165" rx="3" fill="none" stroke="#a0a9b0" stroke-width="1.2"/><rect x="225" y="8" width="210" height="165" rx="3" fill="none" stroke="#a0a9b0" stroke-width="1.2"/><rect x="442" y="8" width="210" height="165" rx="3" fill="none" stroke="#a0a9b0" stroke-width="1.2"/><circle cx="113" cy="81" r="36" fill="#34383f" stroke="#787f87" stroke-width="2"/><circle cx="113" cy="81" r="26" fill="#24282e" stroke="#848b91" stroke-width="1.5"/><path d="M108.21171799344064 67.84430330899728L103.76545613020694 55.62829923878047" stroke="#f6f4eb" stroke-width="5" fill="none" stroke-linecap="round"/><text x="113" y="147" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#20252b"  paint-order="stroke" stroke="#f0f3f5" stroke-width="1.2" stroke-linejoin="round">1 · TIME</text><circle cx="330" cy="81" r="36" fill="#34383f" stroke="#787f87" stroke-width="2"/><circle cx="330" cy="81" r="26" fill="#24282e" stroke="#848b91" stroke-width="1.5"/><path d="M320.1005050633883 71.10050506338834L310.90811690796323 61.90811690796322" stroke="#f6f4eb" stroke-width="5" fill="none" stroke-linecap="round"/><text x="330" y="147" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#20252b"  paint-order="stroke" stroke="#f0f3f5" stroke-width="1.2" stroke-linejoin="round">4 · FEEDBACK</text><circle cx="547" cy="85" r="38" fill="#dce0e1" stroke="#20252b" stroke-width="1.5"/><circle cx="547" cy="85" r="28" fill="#a4aab0" stroke="#20252b" stroke-width="1.5"/><circle cx="547" cy="85" r="21" fill="#edf0ef" stroke="#20252b" stroke-width="1.5"/><text x="547" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#20252b"  paint-order="stroke" stroke="#f0f3f5" stroke-width="1.2" stroke-linejoin="round">12 · DELAY</text><path d="M80 38q33 -26 66 0" fill="none" stroke="#656e79" stroke-width="2"/><path d="M137 32L147 39" stroke="#656e79" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M147 39L137.12888636105137 37.399651435792016L142.11761345922486 30.27289843840135Z" fill="#656e79"/><path d="M297 38q33 -26 66 0" fill="none" stroke="#656e79" stroke-width="2"/><path d="M354 32L364 39" stroke="#656e79" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M364 39L354.1288863610514 37.399651435792016L359.11761345922486 30.27289843840135Z" fill="#656e79"/><path d="M547 22L547 43" stroke="#656e79" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M547 43L542.6503446588877 33.99552897647323L551.3496553411123 33.99552897647323Z" fill="#656e79"/></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="182" viewBox="0 0 660 182" version="1.1">
+  <title>pro short echo</title>
+  <desc>Rotate Time, keep feedback low, press left switch to enable delay.</desc>
+  <rect x="8" y="8" width="210" height="165" rx="3" fill="none" stroke="#a0a9b0" stroke-width="1.2" />
+  <rect x="225" y="8" width="210" height="165" rx="3" fill="none" stroke="#a0a9b0" stroke-width="1.2" />
+  <rect x="442" y="8" width="210" height="165" rx="3" fill="none" stroke="#a0a9b0" stroke-width="1.2" />
+  <circle cx="113" cy="81" r="36" fill="#34383f" stroke="#787f87" stroke-width="2" />
+  <circle cx="113" cy="81" r="26" fill="#24282e" stroke="#848b91" stroke-width="1.5" />
+  <path d="M108.21171799344064 67.84430330899728L103.76545613020694 55.62829923878047" stroke="#f6f4eb" stroke-width="5" fill="none" stroke-linecap="round" />
+  <text x="113" y="147" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#78838f">1 · TIME</text>
+  <circle cx="330" cy="81" r="36" fill="#34383f" stroke="#787f87" stroke-width="2" />
+  <circle cx="330" cy="81" r="26" fill="#24282e" stroke="#848b91" stroke-width="1.5" />
+  <path d="M320.1005050633883 71.10050506338834L310.90811690796323 61.90811690796322" stroke="#f6f4eb" stroke-width="5" fill="none" stroke-linecap="round" />
+  <text x="330" y="147" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#78838f">4 · FEEDBACK</text>
+  <circle cx="547" cy="85" r="38" fill="#dce0e1" stroke="#20252b" stroke-width="1.5" />
+  <circle cx="547" cy="85" r="28" fill="#a4aab0" stroke="#20252b" stroke-width="1.5" />
+  <circle cx="547" cy="85" r="21" fill="#edf0ef" stroke="#20252b" stroke-width="1.5" />
+  <text x="547" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#78838f">12 · DELAY</text>
+  <path d="M80 38q33 -26 66 0" fill="none" stroke="#656e79" stroke-width="2" />
+  <path d="M137 32L147 39" stroke="#656e79" stroke-width="2" fill="none" stroke-linecap="round" />
+  <path d="M147 39L137.12888636105137 37.399651435792016L142.11761345922486 30.27289843840135Z" fill="#656e79" />
+  <path d="M297 38q33 -26 66 0" fill="none" stroke="#656e79" stroke-width="2" />
+  <path d="M354 32L364 39" stroke="#656e79" stroke-width="2" fill="none" stroke-linecap="round" />
+  <path d="M364 39L354.1288863610514 37.399651435792016L359.11761345922486 30.27289843840135Z" fill="#656e79" />
+  <path d="M547 22L547 43" stroke="#656e79" stroke-width="2" fill="none" stroke-linecap="round" />
+  <path d="M547 43L542.6503446588877 33.99552897647323L551.3496553411123 33.99552897647323Z" fill="#656e79" />
+</svg>
