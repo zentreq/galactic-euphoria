@@ -1,56 +1,78 @@
-# Galaxia Pro Lab — user manual
+# 3. Galaxia Pro Lab
 
 Build 901 · USB product `Galaxia Pro Lab` · update identity `SDK-Galaxia_901`
 
-> Bench candidate: offline DSP, native link and FWSC checks passed. Boot, audio, control response, noise, USB and sustained real-time performance have not yet been verified on hardware. Read [Installation and Recovery](https://github.com/zentreq/galactic-euphoria/blob/main/manuals/Installation-and-Recovery.md) before attempting a test.
+> Bench candidate. Offline DSP, native link and FWSC checks passed; boot, audio, control response, noise, USB and sustained real-time performance have not yet been verified on hardware. Read [2. Installation and recovery](Installation-and-Recovery.md) before attempting a test.
 
-## What it does
+## 3.1 Two independent spaces
 
-A stereo delay and a stereo eight-line feedback-delay-network (FDN) reverb run independently. Use either effect, both together, or neither. The delay uses half-rate stereo PCM16 storage with analysis/reconstruction filtering and fractional reads; the reverb runs at full audio rate. The nominal audio rate is 44,118 Hz. This is original DSP, not a port of the stock algorithms.
+Galaxia Pro Lab is one stereo delay and one stereo eight-line FDN reverb. Use either one alone, run the two in series, or let both process the incoming signal in parallel. The dry path remains present. The delay uses half-rate stereo PCM16 storage with analysis/reconstruction filtering and fractional reads; reverb runs at full audio rate (nominal 44,118 Hz). This is original DSP, not a port of factory algorithms.
 
-## Panel guide
+## 3.2 Find the controls
 
-Use the physical positions, not the original printed effect labels. The adapter maps controls as follows (the direction and physical selector calibration still need a pedal test).
+![Galaxia factory front panel, numbered physical controls.](assets/galaxia-front.svg)
 
-| Position | Function | Range / notes |
-| --- | --- | --- |
-| Top left | Delay time | Approximately 20 ms–1.2 s |
-| Top centre | 9-position route selector | See routing table below |
-| Top right | Reverb decay / feedback | Feedback coefficient 0.25–0.96, not a measured RT60 |
-| Bottom left | Delay feedback | 0–0.95 |
-| Bottom middle | Delay return | 0–100% gain |
-| Bottom right | Reverb return | 0–100% gain |
-| Left footswitch | Delay toggle | Green LED component, CC 80 transmitted on press |
-| Right footswitch | Reverb toggle | Red LED component, CC 81 transmitted on press |
+On Elemental Pro, the identical numbers refer to the purple pedal in [1. Hardware at a glance](Hardware.md#12-elemental-pro--front-panel). **Follow the numbers, not the stock effect inscriptions.** Control direction and physical selector calibration still need a pedal test.
 
-Both effects start off. With both off, expect dry audio (digital path, not a claim of relay bypass). Green indicates delay, red reverb, both LED components active when both effects are on.
+| No. | Firmware control | What it changes |
+|---:|---|---|
+| 1 | **TIME** | Delay time, approximately 20 ms–1.2 s |
+| 2 | **ROUTE** | Select signal order; nine positions in three groups |
+| 3 | **DECAY** | Reverb feedback coefficient 0.25–0.96 (not a measured RT60) |
+| 4 | **FEEDBACK** | Delay feedback, 0–0.95 |
+| 5 | **DELAY RETURN** | Delay wet return gain, 0–100% |
+| 6 | **REVERB RETURN** | Reverb wet return gain, 0–100% |
+| 11 | **LED** | Green component = delay; red = reverb; both when both enabled |
+| 12 | **DELAY** | Press to toggle delay; transmits CC 80 on press |
+| 13 | **REVERB** | Press to toggle reverb; transmits CC 81 on press |
 
-## Route selector
+Both effects start off. With both off, expect a dry digital audio path, not a claim of relay bypass. Turning an effect off ramps its wet return down and stops admitting new signal to that engine, while its history continues to advance.
 
-| Physical positions | Signal path | Result |
-| --- | --- | --- |
-| 1–3 | Dry + delay → reverb | Echoes feed the space |
-| 4–6 | Dry + reverb → delay | The reverb return feeds repeats |
-| 7–9 | Delay and reverb in parallel | Each processes the dry input independently |
+## 3.3 First sound — short echo
 
-Each group of three is currently the same route; nine distinct algorithms are not implemented. Both effects must be enabled to hear the full routing difference. Switching route changes the processing order at a block boundary; it is not guaranteed click-free. Turning an effect off ramps its wet return down and stops admitting new signal to that engine, but its history continues to advance.
+![Three visual steps: turn Time 1, keep Feedback 4 low, then press footswitch 12.](assets/pro-short-echo.svg)
 
-## Three starting points
+1. After recovery is qualified and dry audio is verified, turn **FEEDBACK (4)** low. Set **TIME (1)** near its short end and **DELAY RETURN (5)** low.
+2. Press **DELAY (12)**. The green LED component should illuminate. Keep **REVERB (13)** off.
+3. Play a short phrase. Increase delay return until you can hear the repeats clearly; move TIME slowly and listen. Add feedback cautiously.
+4. Press DELAY again to return to dry audio.
 
-After the recovery gates and successful dry audio check:
+**Try it:** play spaced single notes. A short time gives closely spaced repeats; a longer time separates them. If calibration differs from the intended mapping, stop and log the actual knob positions.
 
-- **Short echo:** delay on, reverb off, time low, feedback below halfway, delay return low to moderate.
-- **Echoes into space:** route 1–3, enable both effects, start with both returns low and raise gradually. Moderate delay feedback and reverb decay.
-- **Wide ambient layers:** route 7–9; use a longer delay and cautiously increase reverb decay. Adjust wet returns independently.
+## 3.4 Choose how the engines meet
 
-The dry signal is additive with wet returns; loud input and high returns can saturate the output. Start monitoring quietly and avoid high feedback while checking stability.
+![Three signal routes showing dry signal plus both wet returns, grouped selector positions 1–3, 4–6 and 7–9.](assets/pro-routing.svg)
 
-## Bench console
+| ROUTE (2) | Processing path | Listen for |
+|---|---|---|
+| 1–3 | Dry + delay → reverb | Echoes entering the space |
+| 4–6 | Dry + reverb → delay | Space returning in repeats |
+| 7–9 | Parallel; both process dry independently | Separate overlapping layers |
 
-The SDK USB CDC console exposes the following commands. Enter uppercase commands followed by Enter; use only one terminal for the console.
+The selector groups represent three routes, not nine algorithms. The firmware changes processing order at a block boundary; switching may not be click-free. Both engines must be enabled to hear the full routing difference.
+
+## 3.5 Two tasks for ambient layers
+
+### Echoes into space
+
+1. Set **ROUTE (2)** to 1–3 and engage DELAY and REVERB (12, 13).
+2. Keep FEEDBACK (4) and DECAY (3) moderate. Start DELAY RETURN (5) and REVERB RETURN (6) low.
+3. Play briefly, then raise REVERB RETURN. Listen to the echoes spreading into the tail.
+
+### Wide parallel layers
+
+1. Reduce both returns, then move ROUTE to 7–9.
+2. Try a longer TIME (1) and gradually increase DECAY (3).
+3. Balance the two returns independently; compare with one engine disabled.
+
+The dry signal is additive with wet returns. Loud input and high returns can saturate the output. Start monitoring quietly; avoid high feedback while checking stability.
+
+## 3.6 Bench console
+
+The SDK USB CDC console exposes the commands below. Enter uppercase commands followed by Enter; use only one terminal.
 
 | Command | Action |
-| --- | --- |
+|---|---|
 | A0 / A1 / A2 | Force delay→reverb, reverb→delay, parallel |
 | K | Restore physical selector control |
 | D | Toggle delay |
@@ -59,10 +81,10 @@ The SDK USB CDC console exposes the following commands. Enter uppercase commands
 | M | Report static memory, arena usage, full IRQ and callback peaks across routes |
 | h | Show help |
 
-The app reports `dual_ready`, effect enables and selected route. Timing budget is 69,631 timer ticks per nominal 128-frame block at 24 MHz (about 2.90 ms). `irq_deadline_hits`, `irq_late_since_reset` and `dsp_deadline_hits` should stay zero in every isolated bench test. Report sustained duration, USB activity, route and settings; a static RAM pass is not proof of real-time performance.
+The app reports `dual_ready`, effect enables and selected route. Timing budget: 69,631 timer ticks per nominal 128-frame block at 24 MHz (about 2.90 ms). `irq_deadline_hits`, `irq_late_since_reset` and `dsp_deadline_hits` should stay zero in every isolated bench test. Report sustained duration, USB activity, route and settings; a static RAM pass is not proof of real-time performance.
 
-## Current limits
+## 3.7 Current limits
 
 One delay algorithm and one FDN reverb. No tap tempo, stock effect banks, preset storage, reverse/pattern delays, shimmer, freeze, MIDI preset automation or exposed ping-pong/damping controls. Footswitch CCs are outgoing state notifications, not a documented incoming MIDI control map. No claim of equivalence to any commercial effect.
 
-[Download, checksums and build record](https://github.com/zentreq/galactic-euphoria/blob/main/firmware/bench-901-920/README.md) · [Original source](https://github.com/zentreq/pocket-updater/tree/0622a2ae351c6ea1d9662ae6183f054e0073f348/build-only/galaxia-pro)
+[← 2. Installation and recovery](Installation-and-Recovery.md) · [4. OCCEAN EBB →](OCCEAN-EBB.md) · [Download, checksums and build record](../firmware/bench-901-920/README.md) · [Original source](https://github.com/zentreq/pocket-updater/tree/0622a2ae351c6ea1d9662ae6183f054e0073f348/build-only/galaxia-pro)

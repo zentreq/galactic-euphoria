@@ -9,6 +9,7 @@ Independent custom firmware for the M-VAVE Galaxia / Elemental Pro SDK platform.
 | Galaxia Pro Lab | 901 | [Manual](manuals/Galaxia-Pro-Lab.md) | [Galaxia-Pro-Lab-901-UNTESTED.fwsc](firmware/bench-901-920/Galaxia-Pro-Lab-901-UNTESTED.fwsc) |
 | OCCEAN EBB | 920 | [Manual](manuals/OCCEAN-EBB.md) | [OCCEAN-EBB-Lab-920-UNTESTED.fwsc](firmware/bench-901-920/OCCEAN-EBB-Lab-920-UNTESTED.fwsc) |
 
+- [Illustrated user guide](manuals/README.md) — numbered hardware and firmware chapters.
 - [Wiki](https://github.com/zentreq/galactic-euphoria/wiki) — manuals, installation readiness, controls and experimental use.
 - [Downloads, SHA-256 and validation evidence](firmware/bench-901-920/README.md)
 - [Installation and recovery requirements](manuals/Installation-and-Recovery.md)

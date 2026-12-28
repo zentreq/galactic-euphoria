@@ -1,18 +1,20 @@
-# Galactic Euphoria
+# Galactic Euphoria — user guide
 
-Independent original experimental firmware for the M-VAVE Galaxia stereo pedal platform. Two separate instruments, one hardware family. Elemental Pro shares the SDK target, but neither build has been qualified on either physical unit.
+Independent experimental firmware for the M-VAVE Galaxia stereo pedal platform. Two applications, one shared hardware family. Elemental Pro shares the SDK target, but neither build has been qualified on either physical unit.
 
-| Firmware | Purpose | Status |
-| --- | --- | --- |
-| [Galaxia Pro Lab 901](https://github.com/zentreq/galactic-euphoria/blob/main/manuals/Galaxia-Pro-Lab.md) | Independent stereo delay and reverb with three routings | Offline validated; hardware untested |
-| [OCCEAN EBB 920](https://github.com/zentreq/galactic-euphoria/blob/main/manuals/OCCEAN-EBB.md) | Retrospective micro-looping and a stereo echo / space / wash engine | Offline validated; hardware untested |
+| Chapter | What you will find |
+|---|---|
+| [1. Hardware at a glance](Hardware.md) | Blue Galaxia and purple Elemental Pro; numbered panel diagrams, each connector side and basic connections |
+| [2. Installation and recovery](Installation-and-Recovery.md) | Required backup, independent recovery and bench readiness |
+| [3. Galaxia Pro Lab · 901](Galaxia-Pro-Lab.md) | Independent stereo delay and reverb; routing, first sound and examples |
+| [4. OCCEAN EBB · 920](OCCEAN-EBB.md) | Retrospective micro-looping, wet modes, capture and performance tasks |
+| [5. Downloads and verification](../firmware/bench-901-920/README.md) | FWSC downloads, SHA-256, native build records |
+| [6. Source and licenses](../SOURCE.md) | Public corresponding source, build provenance and credits |
 
-## Start here
+**Before playing:** these are bench candidates, not a stable firmware release. They can be downloaded for qualified experimental testing, but do not install them until a same-unit stock backup and independent cold-ROM recovery have been demonstrated. No official M-VAVE firmware is included. This project is unofficial and not affiliated with M-VAVE or JieLi.
 
-- [Installation and recovery readiness](https://github.com/zentreq/galactic-euphoria/blob/main/manuals/Installation-and-Recovery.md)
-- [Downloads and verification](https://github.com/zentreq/galactic-euphoria/blob/main/firmware/bench-901-920/README.md)
-- [Source, build provenance and licenses](https://github.com/zentreq/galactic-euphoria/blob/main/SOURCE.md)
-
-**These are bench candidates, not a stable firmware release.** They can be downloaded for qualified experimental testing, but do not install them until the required backup and independent cold-ROM recovery have been demonstrated on your particular pedal. No official M-VAVE firmware is included. This project is unofficial and not affiliated with M-VAVE or JieLi.
+The guide uses shared physical control numbers and explicit actions: **turn**, **press**, **select**. Factory inscriptions in the illustrations identify the hardware, not the custom firmware behavior. The illustrations are flat transparent SVGs.
 
 Firmware compiles and packages exclusively through the separate public [Pocket Updater build-only pipeline](https://github.com/zentreq/pocket-updater/actions/runs/52177647599). Galactic Euphoria hosts documentation and byte-exact firmware distribution only.
+
+Editorial reference: [OP–XY user guide](https://teenage.engineering/guides/op-xy) (numbered chapters and illustrated actions) and the supplied PACIFIC manual (panel and connector plates). Text, task diagrams and page structure are original to this guide.
