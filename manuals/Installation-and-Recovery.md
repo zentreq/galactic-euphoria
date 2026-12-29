@@ -8,7 +8,7 @@ These FWSC packages are offline-validated bench candidates for the shared AC791N
 - Preserve two verified reads of the **same unit's** original full 1 MiB flash, compare them, keep an offline copy and record its SHA-256. Never use another unit's backup or share device-specific backups publicly.
 - Prove independent cold-ROM recovery without relying on the running app and verify a read-only recovery/restore route. If this gate is missing, stop; a nonbooting app may leave the pedal inaccessible.
 - Read the pinned upstream [GalaxiaSDK installation and recovery documentation](https://github.com/dhilowitz/GalaxiaSDK/blob/60820d5780ee0cca42fa96f3a22906d60decc53b/docs/INSTALL.md). First establish the unmodified SDK passthrough baseline, stereo audio and stock restoration on that unit.
-- Download the intended FWSC and verify its exact full digest from [901 / 920 Downloads](../firmware/bench-901-920/README.md) or [921 Downloads](../firmware/bench-921/README.md). On macOS, `shasum -a 256 filename.fwsc`; Linux, `sha256sum filename.fwsc`; Windows PowerShell, `Get-FileHash filename.fwsc -Algorithm SHA256`. Compare all 64 hexadecimal characters.
+- Download the intended FWSC and verify its exact full digest from [901 / 920 Downloads](../firmware/bench-901-920/README.md) [921 Downloads](../firmware/bench-921/README.md), or [922 Downloads](../firmware/bench-922/README.md). On macOS, `shasum -a 256 filename.fwsc`; Linux, `sha256sum filename.fwsc`; Windows PowerShell, `Get-FileHash filename.fwsc -Algorithm SHA256`. Compare all 64 hexadecimal characters.
 - Never rename a raw BIN as FWSC, substitute a different package in a loader session, defeat identity checks, deliberately corrupt flash or assume successful compilation implies a safe installation.
 
 ## 2.2 Guarded experimental installation
@@ -19,7 +19,7 @@ If an update appears stalled, reports an unexpected identity or fails to restart
 
 ## 2.3 Qualification checklist (after successful guarded install)
 
-- Exact post-restart identity: `SDK-Galaxia_901` (Pro Lab) `SDK-Galaxia_920` (EBB 920), or `SDK-Galaxia_921` (EBB 921).
+- Exact post-restart identity: `SDK-Galaxia_901` (Pro Lab), `SDK-Galaxia_920` (EBB 920), `SDK-Galaxia_921` (EBB 921), or `SDK-Galaxia_922` (EBB 922).
 - Quiet monitoring; check dry input/output, L-only and R-only routes, mono duplication, all knob/selector positions and both switches.
 - Test each effect/route separately before both effects, high feedback or cross, grain mode or USB audio. Capture long enough to reveal glitches and record callback timing, late blocks and deadline hits.
 - Check normal audio/USB re-enumeration, recovery and exact same-unit stock restoration with the reviewed procedure.

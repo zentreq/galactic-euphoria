@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="381" viewBox="0 0 760 381" role="img"><title>Four sixteenth-note gate patterns; reactive occurs on input attacks</title>
+<rect x="13" y="13" width="734" height="355" rx="14" fill="#f3f9fc" stroke="#172c38" stroke-width="1.6"/>
+<text x="36" y="49" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#172c38">Rhythm patterns · one 16-step cycle</text>
+<text x="36" y="76" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#172c38">Each step = one sixteenth note</text>
+<text x="175" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">1</text>
+<text x="208" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">2</text>
+<text x="241" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">3</text>
+<text x="274" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">4</text>
+<text x="307" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">5</text>
+<text x="340" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">6</text>
+<text x="373" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">7</text>
+<text x="406" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">8</text>
+<text x="439" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">9</text>
+<text x="472" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">10</text>
+<text x="505" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">11</text>
+<text x="538" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">12</text>
+<text x="571" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">13</text>
+<text x="604" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">14</text>
+<text x="637" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">15</text>
+<text x="670" y="108" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#172c38">16</text>
+<text x="36" y="142" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#172c38">GRID</text>
+<rect x="163" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="196" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="229" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="262" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="295" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<line x1="290" y1="119" x2="290" y2="155" stroke="#8eacbb" stroke-width="1" stroke-linecap="round"/>
+<rect x="328" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="361" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="394" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="427" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<line x1="422" y1="119" x2="422" y2="155" stroke="#8eacbb" stroke-width="1" stroke-linecap="round"/>
+<rect x="460" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="493" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="526" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="559" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<line x1="554" y1="119" x2="554" y2="155" stroke="#8eacbb" stroke-width="1" stroke-linecap="round"/>
+<rect x="592" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="625" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="658" y="125" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<text x="36" y="191" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#172c38">SYNC</text>
+<rect x="163" y="174" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="196" y="174" width="24" height="24" rx="4" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="229" y="174" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="262" y="174" width="24" height="24" rx="4" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="295" y="174" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<line x1="290" y1="168" x2="290" y2="204" stroke="#8eacbb" stroke-width="1" stroke-linecap="round"/>
+<rect x="328" y="174" width="24" height="24" rx="4" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="361" y="174" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="394" y="174" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="427" y="174" width="24" height="24" rx="4" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.3"/>
+<line x1="422" y1="168" x2="422" y2="204" stroke="#8eacbb" stroke-width="1" stroke-linecap="round"/>
+<rect x="460" y="174" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="493" y="174" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="526" y="174" width="24" height="24" rx="4" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="559" y="174" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<line x1="554" y1="168" x2="554" y2="204" stroke="#8eacbb" stroke-width="1" stroke-linecap="round"/>
+<rect x="592" y="174" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="625" y="174" width="24" height="24" rx="4" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="658" y="174" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<text x="36" y="240" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#172c38">STUTTER</text>
+<rect x="163" y="223" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="196" y="223" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="229" y="223" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="262" y="223" width="24" height="24" rx="4" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="295" y="223" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<line x1="290" y1="217" x2="290" y2="253" stroke="#8eacbb" stroke-width="1" stroke-linecap="round"/>
+<rect x="328" y="223" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="361" y="223" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="394" y="223" width="24" height="24" rx="4" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="427" y="223" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<line x1="422" y1="217" x2="422" y2="253" stroke="#8eacbb" stroke-width="1" stroke-linecap="round"/>
+<rect x="460" y="223" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="493" y="223" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="526" y="223" width="24" height="24" rx="4" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="559" y="223" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<line x1="554" y1="217" x2="554" y2="253" stroke="#8eacbb" stroke-width="1" stroke-linecap="round"/>
+<rect x="592" y="223" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="625" y="223" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="658" y="223" width="24" height="24" rx="4" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.3"/>
+<text x="36" y="289" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#172c38">SCATTER</text>
+<rect x="163" y="272" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="196" y="272" width="24" height="24" rx="4" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="229" y="272" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="262" y="272" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="295" y="272" width="24" height="24" rx="4" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.3"/>
+<line x1="290" y1="266" x2="290" y2="302" stroke="#8eacbb" stroke-width="1" stroke-linecap="round"/>
+<rect x="328" y="272" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="361" y="272" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="394" y="272" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="427" y="272" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<line x1="422" y1="266" x2="422" y2="302" stroke="#8eacbb" stroke-width="1" stroke-linecap="round"/>
+<rect x="460" y="272" width="24" height="24" rx="4" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="493" y="272" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="526" y="272" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="559" y="272" width="24" height="24" rx="4" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.3"/>
+<line x1="554" y1="266" x2="554" y2="302" stroke="#8eacbb" stroke-width="1" stroke-linecap="round"/>
+<rect x="592" y="272" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="625" y="272" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<rect x="658" y="272" width="24" height="24" rx="4" fill="#176f8f" stroke="#5f8292" stroke-width="1.3"/>
+<line x1="36" y1="313" x2="724" y2="313" stroke="#b7d0db" stroke-width="1" stroke-linecap="round"/>
+<rect x="37" y="329" width="18" height="18" rx="3" fill="#176f8f" stroke="#172c38" stroke-width="1.6"/>
+<text x="65" y="343" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#172c38">slice audible</text>
+<rect x="216" y="329" width="18" height="18" rx="3" fill="#f7fbfd" stroke="#5f8292" stroke-width="1.6"/>
+<text x="244" y="343" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#172c38">rest</text>
+<text x="723" y="343" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#176f8f">Reactive: input onset → one step</text>
+</svg>

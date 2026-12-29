@@ -6,6 +6,8 @@ Build **921** · USB product `Galaxia EBB Lab 921` · update identity `SDK-Galax
 
 [Download 921 FWSC](https://github.com/zentreq/galactic-euphoria/raw/f84d07308e05a5dc29ee8c0939ad834d82230a73/firmware/bench-921/OCCEAN-EBB-Lab-921-UNTESTED.fwsc) · [Checksums and build evidence](../firmware/bench-921/README.md) · [Installation and recovery](Installation-and-Recovery.md)
 
+> **A newer separate experimental candidate is available:** [922 Rhythm guide](OCCEAN-EBB-922.md). This guide describes 921 only; its two-page gestures remain correct for that build.
+
 ## 4B.1 Two engines, two control pages
 
 EBB continuously records recent stereo input. Capture the past with the right switch; turn the left switch on to hear the wet engine. Dry sound remains present. The two engines can interact through CROSS.

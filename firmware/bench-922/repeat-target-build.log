@@ -1,0 +1,36 @@
+Staged /home/runner/work/_temp/GalaxiaSDK/examples/occean_ebb_lab; build with SDK build.sh occean_ebb_lab; never flash automatically.
+occean_ebb_lab.bin: 37456 bytes; RAM 388080 of 442368 bytes used (53 KiB free), RAM code 4664 of 24576
+ota.bin: 7544 bytes (loader 8884)
+{
+  "elf_machine_id": 241,
+  "app_bytes": 37456,
+  "app_sha256": "48f26b085218c2231917f29fad2da6bf6e4edb418746d45284c2bb0fc8d2c24d",
+  "elf_sha256": "b379c2c1a54611482a62cab7580624c4eb2d0a366e71379f0b8925e715c5c3d3",
+  "static_ram_bytes": 388080,
+  "static_ram_region_bytes": 442368,
+  "static_ram_remaining_bytes": 54288,
+  "data_bytes": 80,
+  "bss_bytes": 387984,
+  "ram_code_bytes": 4664,
+  "user_stack_reserved_bytes": 24320,
+  "supervisor_stack_reserved_bytes": 7936,
+  "symbols": {
+    "engine": {
+      "address": "0x1c0d098",
+      "size": 361192
+    },
+    "audio_in": {
+      "address": "0x1c65c00",
+      "size": 1024
+    },
+    "audio_out": {
+      "address": "0x1c66000",
+      "size": 1024
+    },
+    "control": {
+      "address": "0x1c66910",
+      "size": 216
+    }
+  },
+  "note": "Static link accounting only. Stack high water and cycles require hardware."
+}
