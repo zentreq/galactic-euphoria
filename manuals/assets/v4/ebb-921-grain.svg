@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="661" viewBox="0 0 760 661" role="img"><title>Turn a captured phrase into grains</title>
+<rect x="13" y="13" width="734" height="635" rx="14" fill="#f3f9fc" stroke="#172c38" stroke-width="1.6"/>
+<text x="36" y="51" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#172c38">Turn a captured phrase into grains</text>
+<line x1="36" y1="66" x2="724" y2="66" stroke="#7fa6b6" stroke-width="1" stroke-linecap="round"/>
+<circle cx="64" cy="105" r="18" fill="#77c6e4" stroke="#172c38" stroke-width="1.6"/>
+<text x="64" y="111" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#172c38">1</text>
+<path d="M107 115 l10 0 7 -20 9 44 12 -51 10 34 9 -10 15 0" fill="none" stroke="#176f8f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="204" y="95" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#176f8f">PLAY PAGE</text>
+<text x="204" y="120" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#172c38">Capture a short phrase</text>
+<text x="204" y="146" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#172c38">Tap right while the sound is present</text>
+<line x1="37" y1="170" x2="723" y2="170" stroke="#b7d0db" stroke-width="1" stroke-linecap="round"/>
+<circle cx="64" cy="220" r="18" fill="#77c6e4" stroke="#172c38" stroke-width="1.6"/>
+<text x="64" y="226" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#172c38">2</text>
+<circle cx="148" cy="232" r="26" fill="#b9c6cc" stroke="#172c38" stroke-width="1.6"/>
+<circle cx="148" cy="232" r="18" fill="#e7edf0" stroke="#172c38" stroke-width="1.6"/>
+<line x1="148" y1="190" x2="148" y2="205" stroke="#176f8f" stroke-width="3" stroke-linecap="round"/>
+<path d="M142 200 L148 207 L154 200" fill="none" stroke="#176f8f" stroke-width="2.5"/>
+<text x="204" y="210" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#176f8f">HOLD RIGHT · 0.6 s</text>
+<text x="204" y="235" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#172c38">Open Texture page</text>
+<text x="204" y="261" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#172c38">Red pulses; the loop keeps playing</text>
+<line x1="37" y1="285" x2="723" y2="285" stroke="#b7d0db" stroke-width="1" stroke-linecap="round"/>
+<circle cx="64" cy="335" r="18" fill="#77c6e4" stroke="#172c38" stroke-width="1.6"/>
+<text x="64" y="341" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#172c38">3</text>
+<circle cx="148" cy="345" r="26" fill="#343b40" stroke="#172c38" stroke-width="1.6"/>
+<line x1="148" y1="327" x2="148" y2="337" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<path d="M115 336 A34 34 0 0 1 173 320" stroke="#176f8f" stroke-width="2.7" fill="none"/><path d="M165 319 L176 323 L174 312" fill="none" stroke="#176f8f" stroke-width="2.7"/>
+<text x="204" y="325" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#176f8f">KNOB 3 · MIX</text>
+<text x="204" y="350" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#172c38">Pick up at 0%, then raise</text>
+<text x="204" y="376" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#172c38">Grain blend · try 85%</text>
+<line x1="37" y1="400" x2="723" y2="400" stroke="#b7d0db" stroke-width="1" stroke-linecap="round"/>
+<circle cx="64" cy="450" r="18" fill="#77c6e4" stroke="#172c38" stroke-width="1.6"/>
+<text x="64" y="456" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#172c38">4</text>
+<circle cx="148" cy="460" r="26" fill="#343b40" stroke="#172c38" stroke-width="1.6"/>
+<line x1="148" y1="442" x2="148" y2="452" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<path d="M115 451 A34 34 0 0 1 173 435" stroke="#176f8f" stroke-width="2.7" fill="none"/><path d="M165 434 L176 438 L174 427" fill="none" stroke="#176f8f" stroke-width="2.7"/>
+<text x="204" y="440" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#176f8f">KNOB 1 · DECAY</text>
+<text x="204" y="465" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#172c38">Cross 34%, then adjust</text>
+<text x="204" y="491" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#172c38">Grain size · try 20%</text>
+<line x1="37" y1="515" x2="723" y2="515" stroke="#b7d0db" stroke-width="1" stroke-linecap="round"/>
+<circle cx="64" cy="565" r="18" fill="#77c6e4" stroke="#172c38" stroke-width="1.6"/>
+<text x="64" y="571" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#172c38">5</text>
+<circle cx="148" cy="577" r="26" fill="#b9c6cc" stroke="#172c38" stroke-width="1.6"/>
+<circle cx="148" cy="577" r="18" fill="#e7edf0" stroke="#172c38" stroke-width="1.6"/>
+<line x1="148" y1="535" x2="148" y2="550" stroke="#176f8f" stroke-width="3" stroke-linecap="round"/>
+<path d="M142 545 L148 552 L154 545" fill="none" stroke="#176f8f" stroke-width="2.5"/>
+<text x="204" y="555" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#176f8f">HOLD RIGHT · 0.6 s</text>
+<text x="204" y="580" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#172c38">Return to Play page</text>
+<text x="204" y="606" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#172c38">Texture settings stay active</text>
+</svg>

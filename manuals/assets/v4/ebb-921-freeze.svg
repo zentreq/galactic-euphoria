@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="431" viewBox="0 0 760 431" role="img"><title>Freeze a wet tail</title>
+<rect x="13" y="13" width="734" height="405" rx="14" fill="#f3f9fc" stroke="#172c38" stroke-width="1.6"/>
+<text x="36" y="51" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#172c38">Freeze a wet tail</text>
+<line x1="36" y1="66" x2="724" y2="66" stroke="#7fa6b6" stroke-width="1" stroke-linecap="round"/>
+<circle cx="64" cy="105" r="18" fill="#77c6e4" stroke="#172c38" stroke-width="1.6"/>
+<text x="64" y="111" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#172c38">1</text>
+<path d="M107 115 l10 0 7 -20 9 44 12 -51 10 34 9 -10 15 0" fill="none" stroke="#176f8f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="204" y="95" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#176f8f">PLAY</text>
+<text x="204" y="120" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#172c38">Select Echo, Space or Haze</text>
+<text x="204" y="146" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#172c38">Wet on · play a note or chord</text>
+<line x1="37" y1="170" x2="723" y2="170" stroke="#b7d0db" stroke-width="1" stroke-linecap="round"/>
+<circle cx="64" cy="220" r="18" fill="#77c6e4" stroke="#172c38" stroke-width="1.6"/>
+<text x="64" y="226" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#172c38">2</text>
+<circle cx="148" cy="232" r="26" fill="#b9c6cc" stroke="#172c38" stroke-width="1.6"/>
+<circle cx="148" cy="232" r="18" fill="#e7edf0" stroke="#172c38" stroke-width="1.6"/>
+<line x1="148" y1="190" x2="148" y2="205" stroke="#176f8f" stroke-width="3" stroke-linecap="round"/>
+<path d="M142 200 L148 207 L154 200" fill="none" stroke="#176f8f" stroke-width="2.5"/>
+<text x="204" y="210" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#176f8f">HOLD LEFT · 0.6 s</text>
+<text x="204" y="235" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#172c38">Latch the current wet sound</text>
+<text x="204" y="261" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#172c38">Green pulses; new input is gated</text>
+<line x1="37" y1="285" x2="723" y2="285" stroke="#b7d0db" stroke-width="1" stroke-linecap="round"/>
+<circle cx="64" cy="335" r="18" fill="#77c6e4" stroke="#172c38" stroke-width="1.6"/>
+<text x="64" y="341" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#172c38">3</text>
+<circle cx="148" cy="347" r="26" fill="#b9c6cc" stroke="#172c38" stroke-width="1.6"/>
+<circle cx="148" cy="347" r="18" fill="#e7edf0" stroke="#172c38" stroke-width="1.6"/>
+<line x1="148" y1="305" x2="148" y2="320" stroke="#176f8f" stroke-width="3" stroke-linecap="round"/>
+<path d="M142 315 L148 322 L154 315" fill="none" stroke="#176f8f" stroke-width="2.5"/>
+<text x="204" y="325" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#176f8f">HOLD LEFT · 0.6 s</text>
+<text x="204" y="350" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#172c38">Return to live processing</text>
+<text x="204" y="376" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#172c38">Green steady when wet is enabled</text>
+</svg>

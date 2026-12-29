@@ -4,6 +4,8 @@ Build **920** · USB product `Galaxia EBB Lab` · update identity `SDK-Galaxia_9
 
 > **First hardware feedback, 29 December 2026:** a tester reports that EBB 920 runs on their pedal and audible delay/reverb effects are present. Some positions appeared to do little or nothing. Individual mode, control, stereo, recovery and real-time qualifications remain open. The recipes below are derived from the exact 920 source, not claimed as listening-tested presets. Do not treat this as a qualified release. Read [2. Installation and recovery](Installation-and-Recovery.md).
 
+> **A separate candidate is available:** [921 texture and freeze guide](OCCEAN-EBB-921.md). This page continues to describe 920 only; 920 remains unchanged.
+
 ## 4.1 Two channels, one moment
 
 EBB continuously remembers the sound that just happened. Press CAPTURE to turn the last part of this history into a repeating fragment. The second channel adds echo, space or wash to the incoming sound or the captured loop.
