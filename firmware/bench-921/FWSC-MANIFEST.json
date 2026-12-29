@@ -1,0 +1,16 @@
+{
+  "app_area_end": 52407,
+  "app_bytes": 35352,
+  "app_sha256": "f41c4ac965d5c96436e913ff931293d089f26a71ddc18e975662481b16e1ff03",
+  "flash_entry_bytes": 602112,
+  "identity": "SDK-Galaxia_921",
+  "loader_sha256": "9b1133a76a3ff4052184fcb71e6866304bb158ad24abdb0799d768b44c233c34",
+  "package_bytes": 610700,
+  "package_sha256": "efe04d06a214b42e250b95b007b124a206094653dcb08118ac77d0ed08651ab4",
+  "qualified_for_hardware": false,
+  "schema": 1,
+  "sdk_cfg_sha256": "276579954f076886a6a7694f65dc71c034a63a2c204b76749065c0ac7b010d1b",
+  "sdk_commit": "60820d5780ee0cca42fa96f3a22906d60decc53b",
+  "sdk_uboot_sha256": "4e3b4c220dc96641cb5a723f41e68ce41d5261ae9434bb33fbd7f2c59976ded4",
+  "validation": "offline container, CRCs, identity, exact reviewed loader/SDK blobs and original app bytes"
+}

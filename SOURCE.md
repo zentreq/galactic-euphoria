@@ -7,8 +7,10 @@ This is a distribution repository, not a build environment. Official source and 
 | Component | Exact source |
 | --- | --- |
 | Galaxia Pro Lab app, arena, DSP, tests, staging/profile generator | [Public build-only source](https://github.com/zentreq/pocket-updater/tree/0622a2ae351c6ea1d9662ae6183f054e0073f348/build-only/galaxia-pro) |
-| OCCEAN EBB app, core, ETHER DSP, tests and staging | [Public build-only source](https://github.com/zentreq/pocket-updater/tree/0622a2ae351c6ea1d9662ae6183f054e0073f348/build-only/occean-suite) |
-| Build recipe, packer invocation and independent validation | [Workflow](https://github.com/zentreq/pocket-updater/blob/0622a2ae351c6ea1d9662ae6183f054e0073f348/.github/workflows/occean-native-build-only.yml) · [packaging source](https://github.com/zentreq/pocket-updater/tree/0622a2ae351c6ea1d9662ae6183f054e0073f348/build-only/galaxia-pro/package) |
+| OCCEAN EBB 920 app, core, ETHER DSP, tests and staging | [Public build-only source](https://github.com/zentreq/pocket-updater/tree/0622a2ae351c6ea1d9662ae6183f054e0073f348/build-only/occean-suite) |
+| OCCEAN EBB 921 app, original DSP, tests and staging | [Public build-only source](https://github.com/zentreq/pocket-updater/tree/e3afe9e5f183215f48791ec557f2acfe4ee1868f/build-only/occean-suite) |
+| EBB 921 exact build and package scripts | [Workflow](https://github.com/zentreq/pocket-updater/blob/e3afe9e5f183215f48791ec557f2acfe4ee1868f/.github/workflows/occean-native-build-only.yml) · [packaging source](https://github.com/zentreq/pocket-updater/tree/e3afe9e5f183215f48791ec557f2acfe4ee1868f/build-only/galaxia-pro/package) |
+| 901/920 build recipe, packer invocation and independent validation | [Workflow](https://github.com/zentreq/pocket-updater/blob/0622a2ae351c6ea1d9662ae6183f054e0073f348/.github/workflows/occean-native-build-only.yml) · [packaging source](https://github.com/zentreq/pocket-updater/tree/0622a2ae351c6ea1d9662ae6183f054e0073f348/build-only/galaxia-pro/package) |
 | GalaxiaSDK runtime and tools (MPL-2.0) | [SDK 60820d5](https://github.com/dhilowitz/GalaxiaSDK/tree/60820d5780ee0cca42fa96f3a22906d60decc53b) |
 | felucca-bsp (MPL-2.0, applicable third-party licenses) | [BSP cd76d43](https://github.com/hugelton/felucca-bsp/tree/cd76d43ab4b94d6da9a8f1f24f3f4446135196b7) |
 | jl-uboot-tool (MIT) | [ROM tool adb3f18](https://github.com/kagaimiq/jl-uboot-tool/tree/adb3f18889e88ac512ce0a3c4d8cc3d3cb30696a) |
@@ -23,6 +25,6 @@ Original OCCEAN application source is MIT. MPL-covered source/files remain MPL-2
 - [CI run 52177647599](https://github.com/zentreq/pocket-updater/actions/runs/52177647599).
 - SDK-tested JieLi Linux toolchain archive SHA-256: `a1545cddbc451a06bac43eb5cd96d831470c42a97c5c0b1f98879a20fc7647bd`.
 - Public SDK fixture: [45d8396/reverb.fwsc](https://github.com/dhilowitz/GalaxiaSDK/blob/45d83961646602954565695eb312f4708be60823/firmware/reverb.fwsc), SHA-256 `de31580dad0dd51557cd2ef06fe322db33d6e898bdf32f07aede52b9a7c3f4b9`.
-- [Validation manifests and package checksums](firmware/bench-901-920/README.md). Offline pass only; no physical validation.
+- [Validation manifests and package checksums](firmware/bench-901-920/README.md). Offline pass; EBB 920 has initial user-reported playback (not full qualification).
 
-The manuals describe this exact source revision and current adapter. For future releases update the manuals and source correspondence with the exact output digest and build ID.
+EBB 921: [CI 52432845964](https://github.com/zentreq/pocket-updater/actions/runs/52432845964), [native and container evidence](firmware/bench-921/README.md), [generation procedure](firmware/bench-921/GENERATION.md) and [licences](firmware/bench-921/licenses/). Offline pass only for 921. The 920 and 921 manuals describe their respective exact revisions. For future releases update the manuals and source correspondence with the exact output digest and build ID.
